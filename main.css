@@ -1,0 +1,144 @@
+:root {
+    --bg-dark: #2d2d2d;
+    --primary-orange: #e45a33;
+    --accent-blue: #95abb6;
+    --white: #ffffff;
+    --bg-light: #e9e9e9;
+}
+
+body {
+    background-color: var(--bg-light);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.top-header {
+    background-color: var(--bg-dark);
+    padding: 20px 0;
+}
+
+.logo-img {
+    height: 50px;
+    object-fit: contain;
+    display: block;
+}
+
+.navbar-custom {
+    background-color: var(--primary-orange);
+    padding: 0;
+}
+
+.navbar-custom .nav-link {
+    color: var(--white) !important;
+    padding: 15px 25px !important;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.navbar-custom .nav-link:hover {
+    background-color: #d14d2a;
+}
+
+.cart-container {
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.cart-img {
+    height: 25px;
+    margin-right: 10px;
+    object-fit: contain;
+}
+
+.hero-section {
+    background-color: var(--bg-dark);
+    padding: 60px 0;
+    color: var(--white);
+}
+
+.hero-title {
+    color: var(--primary-orange);
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero-subtext {
+    color: var(--accent-blue);
+    font-size: 16px;
+    max-width: 450px;
+    margin-bottom: 25px;
+}
+
+.shop-now-img {
+    width: 160px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.shop-now-img:hover {
+    transform: scale(1.05);
+}
+
+.category-title {
+    background-color: #252525;
+    color: var(--white);
+    padding: 12px 20px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.product-card {
+    background: var(--white);
+    text-align: center;
+    padding: 20px;
+    height: 100%;
+}
+
+.product-name {
+    color: var(--primary-orange);
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    min-height: 35px;
+}
+
+.p-img {
+    height: 140px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.product-price {
+    font-size: 20px;
+    font-weight: bold;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    margin-bottom: 10px;
+}
+
+.btn-add {
+    background-color: var(--accent-blue);
+    color: var(--white);
+    border-radius: 20px;
+    border: none;
+    padding: 5px 20px;
+    font-size: 12px;
+}
+
+footer {
+    background-color: var(--primary-orange);
+    color: var(--white);
+    padding: 15px 0;
+    margin-top: 50px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .hero-section { text-align: center; }
+    .hero-subtext { margin: 0 auto 20px; }
+    .logo-img { margin: 0 auto; }
+}
